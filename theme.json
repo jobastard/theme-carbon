@@ -1,0 +1,21 @@
+{
+  "tokens": {
+    "--kb-shell": "#0A0A0A",
+    "--kb-surface": "#161718",
+    "--kb-surface-hover": "#2F3237",
+    "--kb-work": "#0A0A0A",
+    "--kb-work-header": "#0A0A0A",
+    "--kb-busy": "#0A0A0A",
+    "--kb-border": "rgba(255,255,255,0.06)",
+    "--kb-border-subtle": "rgba(255,255,255,0.04)",
+    "--kb-accent": "#80CBC4",
+    "--kb-accent-hover": "#9AD9D3",
+    "--kb-accent-muted": "rgba(128,203,196,0.08)",
+    "--kb-accent-muted-hover": "rgba(128,203,196,0.2)",
+    "--kb-text": "#D9D9D9",
+    "--kb-text-muted": "#8A8B90",
+    "--kb-text-dim": "#56575D",
+    "--kb-success": "#a3c679",
+    "--kb-danger": "#c85e60"
+  }
+}

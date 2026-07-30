@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "theme-carbon",
+  "name": "Carbon Theme",
+  "version": "1.0.0",
+  "description": "Near-black charcoal shell with a soft teal accent — ported from the Carbon VS Code theme.",
+  "author": "ocean",
+  "capabilities": [
+    "theme"
+  ],
+  "minAppVersion": "2.6.0"
+}
